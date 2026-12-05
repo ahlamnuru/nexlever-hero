@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nexlevr Hero Rebuild
 
-## Getting Started
+This is my rebuild of the hero section from [nexlevr.app](https://nexlevr.app), made for Quest 1 of the Nexlevr AI-Native Full Stack beginner track.
 
-First, run the development server:
+**Live demo:** https://nexlever-hero.vercel.app/
+
+## What I built
+
+I picked the hero section and recreated it from scratch. It has:
+
+- A top bar with the logo, nav links and a "Call" button
+- The main headline, subtitle and short description
+- Small labels like "Products · Brands · Learning" and "Remote-first · Worldwide"
+- A soft red glow in the background (I used this instead of the video)
+- A responsive layout that works from phone width up to desktop
+
+## Built with
+
+- Next.js (App Router)
+- Tailwind CSS
+- Deployed on Vercel
+
+## How I made it
+
+I'm new to Next.js, so I built this together with an AI assistant (Claude). I set up the project, made the layout mobile-first, then added `md:` styles for bigger screens. I changed parts of the code myself to see how Tailwind classes work, like colors, spacing and text sizes.
+
+## What I learned
+
+- How a Next.js project is set up and what `app/page.tsx` does
+- How Tailwind's responsive prefixes (like `md:`) work
+- How to push code to GitHub and deploy it on Vercel
+
+## Run it locally
 
 ```bash
+git clone https://github.com/YOUR-USERNAME/nexlevr-hero.git
+cd nexlevr-hero
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Notes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a learning project and not the official Nexlevr site. All design credit goes to the original at nexlevr.app.
